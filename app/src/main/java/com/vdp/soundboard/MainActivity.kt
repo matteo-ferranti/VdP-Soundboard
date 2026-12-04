@@ -597,6 +597,14 @@ val warcraftSounds = listOf(
     ),
 
     SoundItem(
+        title = "Times change",
+        imageRes = R.drawable.vdp_garrosh,
+        audioRes = R.raw.timeschange,
+        searchTags = listOf("garrosh hellscream", "world of warcraft", "wow")
+
+    ),
+
+    SoundItem(
         title = "You cannot kill hope",
         imageRes = R.drawable.vdp_saurfang,
         audioRes = R.raw.killhope,
@@ -1188,6 +1196,18 @@ val ageofempiresSounds = listOf(
 
 )
 
+val hotsSounds = listOf(
+
+    SoundItem(
+        title = "Nazeebo",
+        imageRes = R.drawable.vdp_nazeebo,
+        audioRes = R.raw.nazeebo,
+        searchTags = listOf("heroes of the storm", "hots", "diablo", "witch doctor")
+
+    )
+
+)
+
 val animeSounds = listOf(
 
 
@@ -1478,6 +1498,14 @@ val movieSounds = listOf(
     ),
 
     SoundItem(
+        title = "Ma lei non sa chi sono io",
+        imageRes = R.drawable.vdp_aggvita,
+        audioRes = R.raw.chisonoio,
+        searchTags = listOf("aldo giovanni e giacomo", "agg", "così è la vita")
+
+    ),
+
+    SoundItem(
         title = "English, motherfucker",
         imageRes = R.drawable.vdp_pulp,
         audioRes = R.raw.englishmf,
@@ -1537,7 +1565,7 @@ val movieSounds = listOf(
         title = "L'unico che sta facendo uno sforzo",
         imageRes = R.drawable.vdp_marianogiusti,
         audioRes = R.raw.evitarechetimeni,
-        searchTags = listOf("boris", "mariano giusti", "corrado guzzanti")
+        searchTags = listOf("boris", "mariano giusti", "corrado guzzanti", "per evitare che io ti meni sono sempre io", "la stessa persona che prima o poi ti menerà")
 
     ),
 
@@ -2318,6 +2346,22 @@ val internationalSounds = listOf(
     ),
 
     SoundItem(
+        title = "These People are crazy",
+        imageRes = R.drawable.vdp_trump,
+        audioRes = R.raw.peoplecrazy,
+        searchTags = listOf("donald trump", "there's something wrong with them")
+
+    ),
+
+    SoundItem(
+        title = "What a stupid question",
+        imageRes = R.drawable.vdp_trump,
+        audioRes = R.raw.whatastupidquestion,
+        searchTags = listOf("donald trump")
+
+    ),
+
+    SoundItem(
         title = "Racism",
         imageRes = R.drawable.vdp_pritzker,
         audioRes = R.raw.racism,
@@ -2412,6 +2456,7 @@ val allSounds = (
                 starcraftSounds +
                 ageofempiresSounds +
                 metalgearSounds +
+                hotsSounds +
                 animeSounds +
                 movieSounds +
                 italianSounds +
@@ -2623,7 +2668,7 @@ fun HomePage(
 
 
         Text(
-            text = "v 3.2" +
+            text = "v 3.3" +
                     ".0 | Made by the Messere",
             modifier = Modifier.fillMaxWidth(),
             textAlign = TextAlign.Center,
@@ -2804,6 +2849,11 @@ fun VideoGamesPage(
             GameSection(
                 title = "AGE OF EMPIRES",
                 sounds = ageofempiresSounds
+            )
+
+            GameSection(
+                title = "HEROES OF THE STORM",
+                sounds = hotsSounds
             )
         }
     }
