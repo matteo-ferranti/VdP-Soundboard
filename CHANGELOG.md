@@ -3,7 +3,7 @@
 ## Version 3.3.0
 
 - Added new sounds
-- 
+
 ## Version 3.2.0
 
 - Added new sounds
